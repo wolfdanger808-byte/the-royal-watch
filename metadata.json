@@ -1,0 +1,6 @@
+{
+  "name": "THE ROYAL WATCH - Luxury Horology & Watch Agency",
+  "description": "Exclusive Swiss luxury watch agency and boutique. Timeless elegance, royal precision, certified authentic timepieces, bespoke collections, and white-glove delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
